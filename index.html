@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RIZZ PAYMENT</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+    body {
+      margin: 0;
+      padding: 30px 15px;
+      font-family: 'Share Tech Mono', monospace;
+      background: #000;
+      color: #ff1a1a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      background-image: linear-gradient(to bottom, #000000, #1a0000);
+      animation: matrixScroll 30s linear infinite;
+    }
+
+    @keyframes matrixScroll {
+      from { background-position: 0 0; }
+      to { background-position: 0 1000px; }
+    }
+
+    h1 {
+      color: #ff0033;
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .thumbnail {
+      width: 160px;
+      height: 160px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #ff0033;
+      margin: 20px 0;
+    }
+
+    .section {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 100%;
+      max-width: 350px;
+      margin-bottom: 40px;
+    }
+
+    .product-card {
+      background: rgba(30, 0, 0, 0.6);
+      border: 1px solid #ff0033;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 0 15px #660000;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .product-card:hover {
+      background: rgba(50, 0, 0, 0.7);
+      transform: scale(1.03);
+    }
+
+    .product-title {
+      font-size: 1.1em;
+      font-weight: bold;
+      color: #ff1a1a;
+    }
+
+    .price {
+      font-size: 0.95em;
+      margin: 6px 0;
+      color: #ff4d4d;
+    }
+
+    .product-detail {
+      display: none;
+      margin-top: 8px;
+      font-size: 0.85em;
+      color: #ff8080;
+      white-space: pre-line;
+    }
+
+    button {
+      background-color: #ff0033;
+      color: black;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-family: inherit;
+      box-shadow: 0 0 10px #ff1a1a;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background-color: #ff1a1a;
+    }
+
+    hr {
+      width: 80%;
+      border: none;
+      height: 1px;
+      background-color: #330000;
+      margin: 30px 0;
+    }
+
+    .note {
+      color: #ffcccc;
+      font-size: 0.9em;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>𓊈𝑿𝑺𝑻𝑹𝑶𝑴 𝑺𝑻𝑶𝑹𝑬𓊉</h1>
+  <img src="https://files.catbox.moe/0ts0kp.jpg" class="thumbnail" />
+
+  <!-- QRIS & DUKUNGAN -->
+  <div class="section">q
+    <button onclick="window.open('-')">QRIS</button>
+    <button onclick="event.preventDefault()">DANA: 081230822878</button>
+    <button onclick="event.preventDefault()">GOPAY: 081230822878</button>
+  </div>
+  <div class="note">Atas Nama: <strong>E N D A N G</strong></div>
+
+  <hr />
+
+  <!-- Produk Section -->
+  <div class="section">
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">𝐑𝐄𝐒𝐒𝐄𝐋𝐄𝐑 𝐗𝐒𝐓𝐑𝐎𝐌 𝐏𝐑𝐈𝐌𝐄</div>
+      <div class="price">Mulai Rp15.000</div>
+      <div class="product-detail">
+𝐁𝐢𝐬𝐚 𝐉𝐮𝐚𝐥 𝐒𝐜𝐫𝐢𝐩𝐭 𝐋𝐚𝐠𝐢
+𝐌𝐚𝐬𝐮𝐤 𝐆𝐫𝐮𝐩 𝐑𝐞𝐬𝐦𝐢 𝐑𝐞𝐬𝐞𝐥𝐥𝐞𝐫
+𝐁𝐢𝐬𝐚 𝐀𝐝𝐝 𝐓𝐨𝐤𝐞𝐧 𝐒𝐞𝐧𝐝𝐢𝐫𝐢
+𝐅𝐫𝐞𝐞 𝐔𝐩𝐝𝐚𝐭𝐞 𝐏𝐞𝐫𝐦𝐚𝐧𝐞𝐧
+𝐀𝐤𝐬𝐞𝐬 𝐃𝐚𝐭𝐚𝐛𝐚𝐬𝐞
+      </div>
+    </div>
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">𝐏𝐀𝐑𝐍𝐄𝐑𝐓 𝐗𝐒𝐓𝐑𝐎𝐌 𝐏𝐑𝐈𝐌𝐄</div>
+      <div class="price">Rp25.000</div>
+      <div class="product-detail">
+𝐁𝐢𝐬𝐚 𝐉𝐮𝐚𝐥 𝐒𝐜𝐫𝐢𝐩𝐭 𝐋𝐚𝐠𝐢
+𝐌𝐚𝐬𝐮𝐤 𝐆𝐫𝐮𝐩 𝐑𝐞𝐬𝐦𝐢 𝐑𝐞𝐬𝐞𝐥𝐥𝐞𝐫/𝐏𝐚𝐫𝐭𝐧𝐞𝐫
+𝐁𝐢𝐬𝐚 𝐀𝐝𝐝 𝐓𝐨𝐤𝐞𝐧 𝐒𝐞𝐧𝐝𝐢𝐫𝐢
+𝐅𝐫𝐞𝐞 𝐔𝐩𝐝𝐚𝐭𝐞 𝐏𝐞𝐫𝐦𝐚𝐧𝐞𝐧
+𝐀𝐤𝐬𝐞𝐬 𝐃𝐚𝐭𝐚𝐛𝐚𝐬𝐞
+𝐁𝐢𝐬𝐚 𝐎𝐩𝐞𝐧 𝐑𝐞𝐬𝐞𝐥𝐥𝐞𝐫
+      </div>
+    </div>
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">𝐌𝐎𝐃𝐙 𝐗𝐒𝐓𝐑𝐎𝐌 𝐏𝐑𝐈𝐌𝐄</div>
+      <div class="price">Rp35.000</div>
+      <div class="product-detail">
+𝐁𝐢𝐬𝐚 𝐉𝐮𝐚𝐥 𝐒𝐜𝐫𝐢𝐩𝐭 𝐋𝐚𝐠𝐢
+𝐌𝐚𝐬𝐮𝐤 𝐆𝐫𝐮𝐩 𝐑𝐞𝐬𝐦𝐢 𝐑𝐞𝐬𝐞𝐥𝐥𝐞𝐫/𝐏𝐚𝐫𝐭𝐧𝐞𝐫/𝐌𝐨𝐝𝐬
+𝐁𝐢𝐬𝐚 𝐀𝐝𝐝 𝐓𝐨𝐤𝐞𝐧 𝐒𝐞𝐧𝐝𝐢𝐫𝐢
+𝐅𝐫𝐞𝐞 𝐔𝐩𝐝𝐚𝐭𝐞 𝐏𝐞𝐫𝐦𝐚𝐧𝐞𝐧
+𝐀𝐤𝐬𝐞𝐬 𝐃𝐚𝐭𝐚𝐛𝐚𝐬𝐞
+𝐁𝐢𝐬𝐚 𝐎𝐩𝐞𝐧 𝐑𝐞𝐬𝐞𝐥𝐥𝐞𝐫
+𝐁𝐢𝐬𝐚 𝐎𝐩𝐞𝐧 𝐏𝐚𝐫𝐭𝐧𝐞𝐫
+𝐍𝐚𝐦𝐚 𝐋𝐮 𝐌𝐚𝐬𝐮𝐤 𝐓𝐡𝐚𝐧𝐤𝐬 𝐓𝐨
+      </div>
+    </div>
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">𝐂𝐄𝐎 𝐗𝐒𝐓𝐑𝐎𝐌 𝐏𝐑𝐈𝐌𝐄</div>
+      <div class="price">Rp40.000</div>
+      <div class="product-detail">
+𝐁𝐢𝐬𝐚 𝐉𝐮𝐚𝐥 𝐒𝐜𝐫𝐢𝐩𝐭 𝐋𝐚𝐠𝐢
+𝐌𝐚𝐬𝐮𝐤 𝐆𝐫𝐮𝐩 𝐑𝐞𝐬𝐦𝐢 𝐑𝐞𝐬𝐞𝐥𝐥𝐞𝐫/𝐏𝐚𝐫𝐭𝐧𝐞𝐫/𝐌𝐨𝐝𝐬/𝐂𝐞𝐨
+𝐁𝐢𝐬𝐚 𝐀𝐝𝐝 𝐓𝐨𝐤𝐞𝐧 𝐒𝐞𝐧𝐝𝐢𝐫𝐢
+𝐅𝐫𝐞𝐞 𝐔𝐩𝐝𝐚𝐭𝐞 𝐏𝐞𝐫𝐦𝐚𝐧𝐞𝐧
+𝐀𝐤𝐬𝐞𝐬 𝐃𝐚𝐭𝐚𝐛𝐚𝐬𝐞
+𝐁𝐢𝐬𝐚 𝐎𝐩𝐞𝐧 𝐑𝐞𝐬𝐞𝐥𝐥𝐞𝐫
+𝐁𝐢𝐬𝐚 𝐎𝐩𝐞𝐧 𝐏𝐚𝐫𝐭𝐧𝐞𝐫
+𝐁𝐢𝐬𝐚 𝐎𝐩𝐞𝐧 𝐌𝐨𝐝𝐞𝐫𝐚𝐭𝐨𝐫
+𝐍𝐚𝐦𝐚 𝐋𝐮 𝐌𝐚𝐬𝐮𝐤 𝐓𝐡𝐚𝐧𝐤𝐬 𝐓𝐨
+𝐅𝐫𝐞𝐞 𝐒𝐜 𝐍𝐨 𝐄𝐧𝐜 𝐗𝐬𝐭𝐫𝐨𝐦
+      </div>
+    </div>
+    
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">𝐌𝐄𝐍𝐘𝐄𝐃𝐈𝐀𝐊𝐀𝐍 𝐉𝐀𝐒𝐁𝐔𝐆 </div>
+      <div class="price">Mulai Rp150.000</div>
+      <div class="product-detail">
+𝐁𝐔𝐆 𝐏𝐄𝐑 𝐍𝐎𝐌𝐎𝐑 1𝐊 (𝐁 𝐀𝐉𝐀)
+
+𝐁𝐔𝐆 𝐏𝐄𝐏 𝐍𝐎𝐌𝐎𝐑 2𝐊 (𝐌𝐀𝐒𝐈𝐇 𝐁 𝐀𝐉𝐀)
+
+𝐁𝐔𝐆 𝐏𝐄𝐑 𝐍𝐎𝐌𝐎𝐑 5𝐊 (𝐋𝐔𝐌𝐀𝐘𝐀𝐍) 𝐒𝐄𝐃𝐎𝐓 𝐊𝐀𝐔𝐓𝐀
+
+𝐁𝐔𝐆 𝐏𝐄𝐑 𝐍𝐎𝐌𝐎𝐑 10𝐊 (𝐂𝐎𝐌𝐁𝐎 𝐀𝐋𝐋 𝐁𝐔𝐆)
+
+      </div>
+    </div>
+
+    <div class="product-card" onclick="toggleDetail(this)">
+      <div class="product-title">𝐎𝐏𝐄𝐍 𝐏𝐀𝐑𝐓𝐍𝐄𝐑 𓊈𝑿𝑺𝑻𝑹𝑶𝑴𓊉 𝑯𝑨𝑵𝒁𝒁</div>
+      <div class="price">Rp25.000</div>
+      <div class="product-detail">
+💀OPEN TK 25.000 💲  💀
+| $Benefit 🎁
+➡️ GET XSTROM NO ENC [ FREE UP ]
+➡️ GET FUNCTION [ XSTROM UP ]
+➡️ GET ADMIN CHANNEL 
+➡️ GET ADMIN GROUP
+ DEFINED
+➡️ GET PT FUNCTION
+©Rayhan
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function toggleDetail(card) {
+      const detail = card.querySelector('.product-detail');
+      detail.style.display = detail.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+
+</body>
+</html>
